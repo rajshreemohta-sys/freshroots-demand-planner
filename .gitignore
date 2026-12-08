@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-e2e
+.env*
+!.env.example
+*.tsbuildinfo
+_old
+.vercel
+test-results
+playwright-report
+data/config
+data/runtime
